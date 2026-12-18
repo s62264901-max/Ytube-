@@ -1,0 +1,6 @@
+{
+  "name": "Ytube",
+  "description": "A modern dark-theme vertical short-video sharing app with swipeable full-screen feed, likes, comments, search, gallery video upload, and creator profiles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
